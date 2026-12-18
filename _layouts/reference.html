@@ -7,7 +7,7 @@
 {% assign pub_cats = "" %}
 {% if entry.award and entry.award != "Best Paper Nomination" %}{% assign pub_cats = pub_cats | append: " awards" %}{% endif %}
 {% if pub_venue contains "CHI" %}{% assign pub_cats = pub_cats | append: " chi" %}{% endif %}
-{% if pub_venue contains "CSCW" or pub_venue contains "Cooperative Work" %}{% assign pub_cats = pub_cats | append: " cscw" %}{% endif %}
+{% if entry.number contains "CSCW" or pub_venue contains "CSCW" or pub_venue contains "Cooperative Work" %}{% assign pub_cats = pub_cats | append: " cscw" %}{% endif %}
 {% if entry.journal %}{% assign pub_cats = pub_cats | append: " journals" %}{% endif %}
 {% if pub_venue contains "Workshop" or pub_venue contains "Poster" or pub_venue contains "Doctoral" or pub_venue contains "Keynote" or pub_venue contains "Presented" or pub_venue contains "Companion" or pub_venue contains "Extended Abstracts" %}{% assign pub_cats = pub_cats | append: " workshops" %}{% endif %}
 {% if entry.pubtype and entry.pubtype != "Short paper" and entry.pubtype != "Dataset paper" and entry.pubtype != "Magazine" %}{% assign pub_cats = pub_cats | append: " workshops" %}{% endif %}
@@ -24,7 +24,7 @@
 {% elsif pub_venue contains "Extended Abstracts" and pub_venue contains "CHI" and no_pt %}{% assign vp = "CHI EA" %}{% assign vpc = "chi" %}
 {% elsif pub_venue contains "CHI Conference" or pub_venue contains "CHI " or pub_venue contains "Human Factors in Computing" %}{% assign vp = "CHI" %}{% assign vpc = "chi" %}
 {% elsif pub_venue contains "Computer-Human Interaction" %}{% assign vp = "TOCHI" %}{% assign vpc = "journal" %}
-{% elsif pub_venue contains "Human-Computer Interaction" or pub_venue contains "Hum.-Comput. Interact." %}{% assign vp = "PACM HCI" %}{% assign vpc = "journal" %}
+{% elsif pub_venue contains "ACM on Human-Computer Interaction" or pub_venue contains "Hum.-Comput. Interact." %}{% assign vp = "PACM HCI" %}{% assign vpc = "journal" %}
 {% elsif pub_venue contains "Web and Social Media" or pub_venue contains "ICWSM" %}{% assign vp = "ICWSM" %}
 {% elsif pub_venue contains "Designing Interactive" %}{% assign vp = "DIS" %}
 {% elsif pub_venue contains "Fairness" or pub_venue contains "FAccT" %}{% assign vp = "FAccT" %}
