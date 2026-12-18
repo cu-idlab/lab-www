@@ -15,7 +15,7 @@ order: 270
 ---
 Large datasets are typically the domain of quantitative scholars, who use computational tools to derive numerical insights. Qualitative researchers, who build deep and contextualized understandings of text such as interviews, open-ended surveys, and social media posts, have had far fewer tools to work with at scale. This project asked how computation and AI might support qualitative scholars in developing rich, interpretive understandings of large corpora, without reducing qualitative analysis to automation.
 
-The project was funded by the National Science Foundation (CHS: Medium, Scaling Qualitative Inductive Analysis through Computational Methods, Award 1764089, 2018 to 2022) and was a collaboration between the Identity Lab, Danielle Albers Szafir's visualization lab, and Casey Fiesler. Its central move was to invert the usual "human-in-the-loop" model, in which people verify what a computational system produces. Instead, the work starts from the insights of human analysts and asks how computation can amplify them.
+The project was funded by the National Science Foundation (CHS: Medium, Scaling Qualitative Inductive Analysis through Computational Methods, Award 1764089, 2018 to 2023) and was a collaboration between the Identity Lab, Danielle Albers Szafir's visualization lab, and Casey Fiesler. Its central move was to invert the usual "human-in-the-loop" model, in which people verify what a computational system produces. Instead, the work starts from the insights of human analysts and asks how computation can amplify them.
 
 ### What we did
 
